@@ -43,4 +43,4 @@ java -jar lib/secretariat/export/bin/jar/Mustang-CLI-2.26.0.jar --no-notices --a
 - Kommunikation, Kommentare, Commit-Messages und Doku auf **Deutsch**; Commit-Präfixe `new:dev:` (Feature) / `chg:dev:` / `fix:dev:` (kurze einzeilige Messages, Details ggf. im Body).
 - Branch-Namen mit Unterstrichen (z. B. `fix_accountname_validator_v3`, `feature_zugferd_25`); PRs gegen `main`. **PRs immer explizit mit `gh pr create --repo Skulli/ruby-secretariat` erstellen** — `gh` wählt bei Forks sonst das Upstream-Repo (fortytools) als Base.
 - Bei Änderungen: `CHANGELOG.md` pflegen und bei Merges nach `main` die Gem-Version in `lib/secretariat/version.rb` bumpen (Bugfixes = Patch); Releases auf `main` als `vX.Y.Z` taggen.
-- Der Hauptnutzer des Gems (symdok) folgt `branch: "main"` — jeder Merge nach `main` ist faktisch ein Release; Verhaltensänderungen im CHANGELOG kenntlich machen.
+- Der Hauptnutzer des Gems (symdok) pinnt auf einen Tag (`tag: "vX.Y.Z"`, seit 2.4.0). Erst der Tag auf `main` macht eine Version für symdok erreichbar (der Release-Workflow legt dabei das GitHub-Release an); Verhaltensänderungen im CHANGELOG kenntlich machen.
