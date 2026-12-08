@@ -24,7 +24,7 @@ Die mitgelieferten Schemas entsprechen **Factur-X 1.09.2 (ZUGFeRD 2.5.2), Profil
 
 ```ruby
 # Gemfile
-gem "secretariat", github: "Skulli/ruby-secretariat", branch: "main"
+gem "secretariat", github: "Skulli/ruby-secretariat", tag: "v2.4.0"
 ```
 
 ## Verwendung
